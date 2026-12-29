@@ -1,4 +1,4 @@
-const CACHE='essenthiam-faith-beta-460';
+const CACHE='essenthiam-faith-beta-470';
 const ASSETS=['./index.html','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS).then(()=>self.skipWaiting()))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('essenthiam-faith-beta-')&&k!==CACHE).map(k=>caches.delete(k))))));
