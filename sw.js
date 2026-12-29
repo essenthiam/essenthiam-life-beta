@@ -1,4 +1,4 @@
-const CACHE='essenthiam-faith-beta-50sanctuary-build-20261229-consolidada-1';
+const CACHE='essenthiam-faith-beta-50sanctuary-build-20261229-consolidada-sync-2';
 const ASSETS=['./index.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./drive.html','./drive.js'];
 const urls=new Map(ASSETS.map(path=>[new URL(path,self.registration.scope).pathname,new URL(path,self.registration.scope).href]));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(new URL(u,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
