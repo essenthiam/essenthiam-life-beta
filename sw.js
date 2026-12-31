@@ -1,6 +1,6 @@
 // Only switch once the entire shell matches the expected release.
-const HASHES={"apple-touch-icon.png": "46de939b6a9fa67bcf7ae1f56da0d1a4740cf01f2dc8b2fb41917d01b546b3ad", "drive.html": "f9f0b45a045e0df3cca4eedf103a205cbea70825fb66af2f049e85e2b73f4123", "drive.js": "b313407ab7edbc0e4d58eb36fe8964fc906c90dc482419d3f6281fef10fea669", "icon-192.png": "c42af1ba5aea0b19b46afed4658876599221dc6d5e704f47a70eb66baa30a15e", "icon-512.png": "c5c88938e1aee273fd8d42bc18256ac444a1877d44d46d6c1b1e6a24276fe58d", "index.html": "d971ab4f93a71340b973e0f5d716990ed665241c67c55d11013be5dbd7943d6e", "manifest.json": "ebbb74618b173a6a82b04ba4b1eeb2c08ca81a983795e0c7fc01ba09958b579f"};
-const CACHE='essenthiam-life:5.1:'+self.registration.scope+':2d020f4bd49b696f';
+const HASHES={"apple-touch-icon.png": "46de939b6a9fa67bcf7ae1f56da0d1a4740cf01f2dc8b2fb41917d01b546b3ad", "drive.html": "f9f0b45a045e0df3cca4eedf103a205cbea70825fb66af2f049e85e2b73f4123", "drive.js": "b313407ab7edbc0e4d58eb36fe8964fc906c90dc482419d3f6281fef10fea669", "icon-192.png": "c42af1ba5aea0b19b46afed4658876599221dc6d5e704f47a70eb66baa30a15e", "icon-512.png": "c5c88938e1aee273fd8d42bc18256ac444a1877d44d46d6c1b1e6a24276fe58d", "index.html": "4bfb9ac85ee064f3143394d14c42970c7f3268a577c75d88f81807ea6dcf1086", "manifest.json": "ebbb74618b173a6a82b04ba4b1eeb2c08ca81a983795e0c7fc01ba09958b579f"};
+const CACHE='essenthiam-life:5.1.1:'+self.registration.scope+':4bfb9ac85ee064f3';
 const assets=new Map(Object.keys(HASHES).map(name=>[new URL(name,self.registration.scope).href,name]));
 async function checked(url,name){
  const r=await fetch(url,{cache:'no-store',redirect:'error',credentials:'omit'});
